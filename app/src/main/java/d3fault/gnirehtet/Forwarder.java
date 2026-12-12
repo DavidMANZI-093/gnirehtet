@@ -36,7 +36,7 @@ public class Forwarder {
 
   private static final String TAG = Forwarder.class.getSimpleName();
 
-  private static final int BUFSIZE = IPPacketOutputStream.MAX_IP_PACKET_LENGTH;
+  static final int BUFSIZE = IPPacketOutputStream.MAX_IP_PACKET_LENGTH;
 
   private static final byte[] DUMMY_ADDRESS = {42, 42, 42, 42};
   private static final int DUMMY_PORT = 4242;
